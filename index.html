@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Weather Dashboard</h1>
+      <div class="controls">
+        <input id="city-input" placeholder="输入城市（例如 Beijing）" />
+        <button id="search-btn">搜索</button>
+        <label class="switch">
+          <input type="checkbox" id="unit-toggle" />
+          <span class="slider"></span>
+        </label>
+        <span id="unit-label">°C</span>
+      </div>
+    </header>
+
+    <main>
+      <div id="status" class="status">请输入城市并点击“搜索”。</div>
+      <section id="current" class="card hidden"></section>
+      <section id="forecast" class="forecast hidden"></section>
+    </main>
+
+    <footer>数据来源：OpenWeatherMap · 示例演示</footer>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
